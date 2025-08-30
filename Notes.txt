@@ -1,0 +1,78 @@
+launchSettings.json -> we have launch related information in this file
+
+Controllers folder -> Inside this folder we will have different endpoints or controllers 
+for our application 
+
+appsettings.json -> This file is used to store configuration for our application 
+-> stuff like log levels and connection strings to the database also reside in this appsettings.json file
+-> Environment specific variables also reside in this file
+
+Logging:- This section configures how the application logs information.
+LogLevel.Default:- Sets the default logging level to Information, meaning general application events will be logged.
+LogLevel.Microsoft.AspNetCore:- Sets the logging level for ASP.NET Core framework logs to Warning, so only warnings and errors from the framework will be logged.
+
+"AllowedHosts": "*" -> This setting allows requests from any host (*). 
+
+Program.Cs -> This is an important file in this the ASP.Net core framework
+-> The Program.cs file is the entry point of the application
+-> when the application runs, the code inside the Program.cs file is executed first
+-> In this file we add dependencies to our application
+
+"ASP.NET core gives us dependencies injection by default"
+
+-> Another important function of the program.cs file is to configure the HTTP request pipeline
+By using the request pipeline, we add middleware which is a software that assemble into an application pipeline
+to handle request request and response 
+
+REST :-> Represntational State Transfer
+->it is a style of architecture for building web services 
+-> REST is a set of principles that define how web servces should be 
+designed and intract with each other 
+
+->REST is based on the concept of resources
+Resource -> A Resource is anything that can be identified and manipulates through a web service
+-> in restful architecture, resources are accessed through ULRs
+-> Each URI identifies a specific resource and HTTP verbs are used to perform actions on these resources
+
+->for example a get request can be used to retrieve a resource, while a post request can be used to create a new resource
+
+REST also emphasizes a stateless client-server model this means the server should not store any client state between these requests and the client should
+provide all the necessary information with each and every request
+
+# ASP.NET Core provides a powerful and flexible platform for building 
+restful APIs with it's support for:
+
+HTTP verbs
+Routing 
+Model Binding 
+Content Negotiation 
+Respose Types
+
+HTTP verbs-> HTTP verbs defines the types of actions that can be performed on a resource
+identified by a URI
+eg-> GET, POST, PUT, DELETE, PATCH, OPTIONS
+
+GET can be used in two different ways, first one to get all the employees, and second is to get a single employee by their unique identifire
+
+
+Routing-> in ASP.NET core web ApIs, routing is the process of matching incoming HTTP request to the appropriate action methods that will
+handle those requests.
+-> Routing is used to map the URL of a request to a controller and then it's action method
+
+# Swagger is a popular tool for documenting APIs and providing a user friendly interface for testing and exploring the apis
+
+HTTP RESPONSE CODES:
+ 1xx – Informational – Request received, continuing process
+ 2xx – Success – The action was successfully received, understood, and accepted
+ 3xx – Redirection – Further action must be taken in order to complete the request
+ 4xx – Client Error – The request contains bad syntax or cannot be fulfilled
+ 5xx – Server Error – The server failed to fulfill an apparently valid request
+
+#
+
+
+
+
+
+
+
